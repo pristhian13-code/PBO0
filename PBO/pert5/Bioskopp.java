@@ -1,4 +1,4 @@
-package pbo_java.project_individu;
+package pert5;
 
 import java.util.Scanner;
 

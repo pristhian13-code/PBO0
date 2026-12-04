@@ -1,3 +1,5 @@
+package pert8;
+
 // HIERARCHICAL: Orang -> Pelatih dan Orang -> Anggota
 class Orang {
     protected String nama;

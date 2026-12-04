@@ -1,3 +1,5 @@
+package pert8;
+
 // MULTILEVEL: Karyawan -> Divisi -> Senior
 class Karyawan {
     protected String nama;

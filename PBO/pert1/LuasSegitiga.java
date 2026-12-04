@@ -1,3 +1,5 @@
+package pert1;
+
 public class LuasSegitiga {
     public static void main(String[] args) {
         double alas = 10;

@@ -1,4 +1,4 @@
-package pbo_java.project_individu;
+package Sistembioskop;
 
 import java.util.Scanner;
 

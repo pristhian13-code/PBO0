@@ -1,3 +1,5 @@
+package pert3;
+
 import java.util.Scanner;
 
 public class DiskonPembelian {

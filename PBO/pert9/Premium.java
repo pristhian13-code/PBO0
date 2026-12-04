@@ -1,4 +1,4 @@
-package pbo_java.project_individu;
+package pert9;
 
 public class Premium extends Film {
     private double biayaTambahan;

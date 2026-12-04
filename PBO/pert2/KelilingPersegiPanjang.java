@@ -1,3 +1,5 @@
+package pert2;
+
 public class KelilingPersegiPanjang {
     public static void main(String[] args) {
         double panjang = 12.5;

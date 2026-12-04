@@ -1,4 +1,4 @@
-package pbo_java.project_individu;
+package pert6;
 
 public class Tarif {
     public static double hargahari(double harga, int kode) {

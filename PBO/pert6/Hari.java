@@ -1,4 +1,4 @@
-package pbo_java.project_individu;
+package pert6;
 
 public class Hari {
     public static String namahari(int kode) {

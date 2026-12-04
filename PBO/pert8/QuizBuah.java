@@ -1,3 +1,5 @@
+package pert8;
+
 // HIERARCHICAL: Buah -> Mangga dan Buah -> Jeruk
 class Buah {
     protected String nama;
