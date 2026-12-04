@@ -1,8 +1,8 @@
 # PBO - Pemrograman Berorientasi Objek
 
-Nama  : (isi nama)
-NIM   : (isi NIM)
-Kelas : (isi kelas)
+Nama  : Muhammad Rafi Pristhiansyah
+NIM   : 20250810203
+Kelas : PBO CROO1
 
 Repositori ini memuat tugas dan live coding mata kuliah PBO. Setiap folder `pertX` memiliki `Readme.md` yang menjelaskan materi dan implementasinya. Project individu yang dikembangkan adalah **Sistem Pemesanan Tiket Bioskop**.
 

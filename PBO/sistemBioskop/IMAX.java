@@ -2,7 +2,7 @@ package Sistembioskop;
 
 // MULTILEVEL
 public class IMAX extends Premium {
-    private int ukuranLayar; // dalam meter
+    private int ukuranLayar; 
 
     public IMAX(String judul, double harga, int sisa, double biayaTambahan, int ukuranLayar) {
         setJudul(judul);
